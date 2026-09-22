@@ -1,3 +1,3 @@
-#Welcome to the CS3250-project-1 wiki!
+# Welcome to the CS3250-project-1 wiki!
 
 This will be our Inital Documentation for the project, we will include information such as diagrams and all in here
