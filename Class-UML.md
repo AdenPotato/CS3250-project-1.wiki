@@ -1,3 +1,5 @@
+
+```mermaid
 flowchart LR
     %% Actor Definition
     Student["👤 Student"]
@@ -28,3 +30,4 @@ flowchart LR
 
     %% Include Relationship
     UC_ViewGPA -. "<<include>>" .-> UC_CalcGPA
+```
